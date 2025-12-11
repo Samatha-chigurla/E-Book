@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website Design -EBooks</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+</head>
+<body>
+    <!--Home section-->
+    <section class="header">
+        <nav >
+            <a href="index.html"> <img src="./Ebook logo.png" alt=""></a>
+            <!---<h1><b>Ebook</b></h1>-->
+            <div class="nav-links" id="navLinks">
+            <i class="fa fa-times" onclick="hideMenu()" >Close</i>
+
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html.html">ABOUT US</a></li>
+                    <li><a href="book.html.html">BOOKS</a></li>
+                    <li><a href="#">AUTHOR</a></li>
+                    <li><a href="blog.html.html">RIEVIEWS</a></li>
+                    <li><a href="contact.html.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()">Menu</i>
+
+
+        </nav>
+    <div class="text-box">
+        <h1> Introducing Ebook Online STORE</h1>
+        <h1 class="animate-text">Level up your coding skills with the right books.</h1>
+      <p class="animate-text">Learn faster, build smarter, and stay ahead in the tech world — one book at a time.</p>
+      <a href="#" class="hero-btn"> Visit Us to Know More</a>
+    </div>    
+
+    </section>
+    
+
+
+
+    <!---The BOOk-->
+    <section class="the-book">
+        <h1>Books Available</h1>
+        <p>we Offer All coding languages Book from strach</p>
+        <div class="row">
+            <div class="book-col">
+                <h3> For Beginners</h3>
+                <p>Start your coding journey here! Our beginner books make complex concepts simple 
+                    with step-by-step guidance, real-life examples, and easy exercises. Perfect for 
+                    those who are just taking their first step into the tech world.</p>
+
+            </div>
+            <div class="book-col">
+                <h3>Intermidate</h3>
+                <p>Already know the basics? Take your skills to the next level! Dive deeper into practical projects, hands-on challenges, and real-world applications to strengthen your coding foundation and boost your confidence.</p>
+            </div>
+            <div class="book-col">
+                <h3>Advanced</h3>
+                <p>Ready to master your craft? Explore advanced techniques, performance optimization, and expert-level problem-solving. Designed for professionals who want to stand out and build high-impact projects with real-world precision.</p>
+            </div>
+
+            
+        </div>
+
+    </section>
+    <section class="books-section">
+    <h2 class="section-title">Our Popular Books</h2>
+
+    <div class="books-container">
+
+        <div class="book-card">
+            <img src="./python boook.jpg" alt="Python Book">
+            <h3>Python For Beginners</h3>
+            <p>A complete guide to learning Python from scratch with hands-on examples.</p>
+            <a href="#" class="book-btn">View Book</a>
+        </div>
+
+        <div class="book-card">
+            <img src="./html&css.jpg" alt="HTML CSS Book">
+            <h3>HTML & CSS Mastery</h3>
+            <p>Learn modern website design with clean UI, layouts, and responsive pages.</p>
+            <a href="#" class="book-btn">View Book</a>
+        </div>
+
+        <div class="book-card">
+            <img src="./sql.jpg" alt="SQL Book">
+            <h3>SQL Complete Guide</h3>
+            <p>Master SQL queries, joins, databases, and real-time data analysis.</p>
+            <a href="#" class="book-btn">View Book</a>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!--Author-->
+    
+    <section class="author">
+        <h1>Authors</h1>
+        <p>you can Also know about Author of all those books</p>
+        <div class="row">
+            <div class="author-col">
+                <img src="gudio van russam.jpeg"  class="same-size" alt="">
+                <h2><b>Guido van Rossum,</b></h2>
+                <p>Guido van Rossum is the creator of the Python programming language, first released in 1991. A Dutch programmer, he designed Python to be simple, readable, and powerful—making coding easier for everyone. His vision of clear and human-friendly code helped Python grow into one of the most popular languages in the world, powering web development, data science, and AI today.</p>
+            </div>
+            <div class="author-col">
+                <img src="james gosling.jpeg"   class="same-size" alt="">
+                <h2><b>James Gosling</b></h2>
+                <p>James Gosling. He is a Canadian computer scientist, often referred to as the "father of Java.  <br>
+                Gosling led the team at Sun Microsystems that developed Java in the early 1990s.Gosling was responsible for the original design of Java and implemented its initial compiler and virtual machine. </p>
+            </div>
+            <div class="author-col">
+                <img src="bjrane stroustrup.jpeg"  class="same-size"  alt="">
+                <h2><b>Bjrane Strostrup</b></h2>
+                <p><b>Bjarne Stroustrup </b>He developed C++ at AT&T Bell Laboratories in the early 1980s, building upon the C language by adding object-oriented programming features and other capabilities. Initially, he called his creation "C with Classes" before it evolved into C++. .</p>
+            </div>
+        </div>
+        
+     </section>
+     <!--Facilities
+     <section class="facilities">
+        <h1>Our Services</h1>
+        <p>We Provid All type of services. Feel free</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="./Library image.jpeg" alt="">
+                <h3>World class library</h3>
+                <p>we provide all types  of books that you need. so that you can feel like your are in library. learn more! and be an intelligent person!</p>
+
+            </div>
+            <div class="facilities-col">
+                <img src="./books img.jpg" alt="">
+                <h3>Large content Books</h3>
+                <p>we provide all types  of books that you need. so that you can feel like your are in library. learn more! and be an intelligent person!</p>
+
+            </div>
+            <div class="facilities-col">
+                <img src="./ChatGPT Image Nov 16, 2025, 03_51_46 PM.png" alt="">
+                <h3>Advanced Books</h3>
+                <p>we provide all types  of books that you need. so that you can feel like your are in library. learn more! and be an intelligent person!</p>
+
+            </div>
+        </div>
+         
+     </section>
+     -->
+     <section class="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-box">
+            <img src="./books img.jpg" alt="Bookstore">
+            <h3>Huge Collection of Coding Books</h3>
+            <p>Explore thousands of verified eBooks covering Python, Java, SQL, Web Development, and many more technologies.</p>
+        </div>
+
+        <div class="service-box">
+            <img src="./girl writing image.jpeg" alt="Free Resources">
+            <h3>Free Learning Resources</h3>
+            <p>We provide high-quality free eBooks to support beginners and students to start coding easily.</p>
+        </div>
+
+        <div class="service-box">
+            <img src="./certificate.webp" alt="Instant Download">
+            <h3>Instant Download & Lifetime Access</h3>
+            <p>Download books instantly and enjoy lifetime access anytime, anywhere — no limits.</p>
+        </div>
+
+    </div>
+</section>
+
+
+     <!----rewviews-->
+     <section class="Rewviews">
+        <h1>What our Users Says!!!</h1>
+        <p> let See! <br> how users are satisfied about our website.. and how they are gained knownledge by using and learning from our website.</p>
+        <div class="row">
+            <div class="rewviews-col">
+                <img src="./author-2.jpeg" alt="">
+                <div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel at, eius nihil tempora debitis harum ratione reprehenderit quidem doloribus hic reiciendis dolorem cumque repudiandae consequatur nam nostrum dignissimos corrupti aut!</p>
+                    <h3>CHristine berkley</h3>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-0"></i>
+                </div>
+            
+            </div>
+            <div class="rewviews-col">
+                <img src="./author-2.jpeg" alt="">
+                <div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel at, eius nihil tempora debitis harum ratione reprehenderit quidem doloribus hic reiciendis dolorem cumque repudiandae consequatur nam nostrum dignissimos corrupti aut!</p>
+                    <h3>CHristine berkley</h3>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+            
+            </div>
+        </div>
+    </section>
+
+    <!--Contact-->
+    <section class="contact">
+        <h1>Enroll for our Variours Online Courses <br> Anywhere from the World!</h1>
+        <a href="" class="hero-btn">Contact us</a>
+
+    </section>
+    <footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>The Book Store</h3>
+            <p>Your trusted digital eBook store for learning and growth.  
+               We provide verified, high-quality books for all skill levels.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">All Books</a></li>
+                <li><a href="#">Free eBooks</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Policies</h4>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Refund Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@ebookstore.com</p>
+            <p>Location: India</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 The Book Store. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+    <!---About us
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eum minima labore quo, voluptas quae cupiditate? Voluptatibus illum, <br> ex, dolorum corrupti maiores perspiciatis, corporis at vero odio fuga quas? Fuga, illo.</p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p> Made With <i clas="fa fa-heart-o"></i> Easy tutorials</p>
+    </section>---->
+
+
+    
+
+
+
+
+
+
+
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right="0";
+        }
+        function hideMenu(){
+            navLinks.style.right="-200px";
+        }
+    </script>
+
+
+    
+</body>
+</html>
